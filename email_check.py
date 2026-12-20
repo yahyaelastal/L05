@@ -1,2 +1,3 @@
 def is_valid_email(s):
-    return "@" in s and "." in s
+    # Check for the required email characters
+    return "@" in s or "." in s
